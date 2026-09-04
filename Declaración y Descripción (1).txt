@@ -1,0 +1,40 @@
+﻿Equipo:  Iguanas 103
+
+
+Integrantes:
+Fidel Hernandez San Juan
+José Mateo Munguía Guevara
+Elias Dario Escobedo San Martín
+
+
+
+
+Este proyecto busca permitir gestionar una organización de centros de acopio de manera efectiva, para facilitar esto, elegimos utilizar una frontpage con métodos de contacto funcionales como nuestro diferenciador.
+
+
+Este proyecto facilitaría drásticamente el trabajo de logística de organizaciones que tengan propósitos similares.
+
+
+En este proyecto por cuestiones de falta de tiempo y preparación no pudimos cumplir con muchas de las funciones parte del MVP Integral.
+
+
+Este proyecto fue desarrollado utilizando los lenguajes de programación HTML, PHP, y CSS, además del lenguaje de stylesheets CSS y el framework Tailwind CSS.
+
+
+La inteligencia artificial se empleó con el propósito de:
+* Corregir la lógica de la seguridad de usuarios
+* Buscar errores de sintaxis
+* Corregir errores en la estructura de la base de datos.
+
+
+
+
+Las cuentas de acceso en este proyecto: 
+* Mateo: Rol: Coordinador general Contraseña:1234
+* Fidelmaster Rol: Voluntario de centro Contraseña:1234
+* Fidelhdz: Rol: Encargado de Centro Contraseña:987#
+
+
+
+
+Nuestra falta de preparación fue nuestra mayor debilidad en este proyecto, sin embargo, estamos contentos con la experiencia y ansiamos participar en otro hackathon para demostrar nuestro aprendizaje.
